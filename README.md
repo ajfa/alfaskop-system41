@@ -196,3 +196,7 @@ System 41 media: 19 eight inch volumes and 13 five and a quarter inch ones.
 ## Licence
 
 BSD-3-Clause, the same as MAME, whose driver and devices this extends.
+
+## AI assistance
+
+Written with the help of Claude (Anthropic).
